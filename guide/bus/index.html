@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>밀양 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 밀양 생활정보</title>
+<meta name="description" content="밀양 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/miryang/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="밀양 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 밀양 생활정보">
+<meta property="og:description" content="밀양 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/miryang/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.nw{white-space:nowrap;overflow-wrap:normal}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "밀양 생활정보", "item": "https://seosan-info.github.io/miryang/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/miryang/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/miryang/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 밀양 생활정보 열기</a>
+<p class="site">밀양 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>밀양 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">밀양에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 77개</h2>
+<p class="note">노선별 첫차·막차 시각은 정류장 시간표와 차내 안내를 확인하세요. 정류장 위치는 원본 사이트의 버스노선표에서 볼 수 있습니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>운행 방면</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">21</span></td><td class="cell">21 e편한밀양강 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">22(직행)</span></td><td class="cell">22(직행) 밀양역 → 표충사종점</td></tr>
+<tr><td class="cell"><span class="nw">22.(직행)</span></td><td class="cell">22.(직행) 표충사종점 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">23</span></td><td class="cell">23 대동아파트 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">24</span></td><td class="cell">24 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">25(호출형)</span></td><td class="cell">25(호출형) 삼랑진역 → 삼랑진읍행정복지센터</td></tr>
+<tr><td class="cell"><span class="nw">25-1</span></td><td class="cell">25-1 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">25-2</span></td><td class="cell">25-2 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">26</span></td><td class="cell">26 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">27-1</span></td><td class="cell">27-1 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">27-2</span></td><td class="cell">27-2 밀양역 → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">100</span></td><td class="cell">100 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">200</span></td><td class="cell">200 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">300</span></td><td class="cell">300 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">300부북</span></td><td class="cell">300부북 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">300상동</span></td><td class="cell">300상동 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">300청운</span></td><td class="cell">300청운 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">400</span></td><td class="cell">400 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">400금곡</span></td><td class="cell">400금곡 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">500</span></td><td class="cell">500 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">600</span></td><td class="cell">600 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">600금동</span></td><td class="cell">600금동 밀양역(종점) → 가곡주공아파트</td></tr>
+<tr><td class="cell"><span class="nw">감물리1</span></td><td class="cell">감물리1 시외버스터미널 → 시외버스터미널(종점) / 감물리1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">감물리2</span></td><td class="cell">감물리2 시외버스터미널 → 시외버스터미널(종점) / 감물리2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">고례</span></td><td class="cell">고례 시외버스터미널 → 시외버스터미널(종점) / 고례 시외버스터미널 → 시외버스터미널(종점) / 고례 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">구기</span></td><td class="cell">구기 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">국전</span></td><td class="cell">국전 시외버스터미널 → 시외버스터미널(종점) / 국전 시외버스터미널 → 시외버스터미널(종점) / 국전 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">금동</span></td><td class="cell">금동 밀양역(종점) → 밀양역 / 금동 밀양역(종점) → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">남산</span></td><td class="cell">남산 시외버스터미널 → 시외버스터미널(종점) / 남산 밀양역(종점) → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">대촌</span></td><td class="cell">대촌 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">대항</span></td><td class="cell">대항 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">대흥동1</span></td><td class="cell">대흥동1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">대흥동2</span></td><td class="cell">대흥동2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">도곡</span></td><td class="cell">도곡 시외버스터미널 → 시외버스터미널(종점) / 도곡 시외버스터미널 → 시외버스터미널(종점) / 도곡 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">두곡</span></td><td class="cell">두곡 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">멍에실</span></td><td class="cell">멍에실 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">발례</span></td><td class="cell">발례 시외버스터미널 → 시외버스터미널(종점) / 발례 시외버스터미널 → 시외버스터미널(종점) / 발례 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">부산대1</span></td><td class="cell">부산대1 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">부산대2</span></td><td class="cell">부산대2 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">부산대3</span></td><td class="cell">부산대3 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">삼남1</span></td><td class="cell">삼남1 행복마을아파트 → 행복한마을아파트</td></tr>
+<tr><td class="cell"><span class="nw">삼남2</span></td><td class="cell">삼남2 수산터미널 → 수산터미널</td></tr>
+<tr><td class="cell"><span class="nw">삼남3</span></td><td class="cell">삼남3 행복마을아파트 → 행복한마을아파트</td></tr>
+<tr><td class="cell"><span class="nw">삼남4</span></td><td class="cell">삼남4 수산터미널 → 수산터미널</td></tr>
+<tr><td class="cell"><span class="nw">삼랑</span></td><td class="cell">삼랑 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진</span></td><td class="cell">삼랑진 밀양역(종점) → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진1-1</span></td><td class="cell">삼랑진1-1 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진1-2</span></td><td class="cell">삼랑진1-2 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진1-3</span></td><td class="cell">삼랑진1-3 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진1-4</span></td><td class="cell">삼랑진1-4 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진1-5</span></td><td class="cell">삼랑진1-5 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진2-1</span></td><td class="cell">삼랑진2-1 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진2-2</span></td><td class="cell">삼랑진2-2 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">삼랑진2-3</span></td><td class="cell">삼랑진2-3 삼랑진역 → 삼랑진역</td></tr>
+<tr><td class="cell"><span class="nw">상동</span></td><td class="cell">상동 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">서가정1</span></td><td class="cell">서가정1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">서가정2</span></td><td class="cell">서가정2 시외버스터미널 → 시외버스터미널(종점) / 서가정2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">소태</span></td><td class="cell">소태 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">수산</span></td><td class="cell">수산 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">신곡</span></td><td class="cell">신곡 시외버스터미널 → 시외버스터미널(종점) / 신곡 시외버스터미널 → 시외버스터미널(종점) / 신곡 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">얼음골</span></td><td class="cell">얼음골 시외버스터미널 → 시외버스터미널(종점) / 얼음골 시외버스터미널 → 시외버스터미널(종점) / 얼음골 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">엄광1</span></td><td class="cell">엄광1 시외버스터미널 → 시외버스터미널(종점) / 엄광1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">엄광2</span></td><td class="cell">엄광2 시외버스터미널 → 시외버스터미널(종점) / 엄광2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">영남</span></td><td class="cell">영남 밀양관아 → 밀양관아</td></tr>
+<tr><td class="cell"><span class="nw">용활</span></td><td class="cell">용활 밀양관아 → 밀양관아</td></tr>
+<tr><td class="cell"><span class="nw">위양1</span></td><td class="cell">위양1 시외버스터미널 → 시외버스터미널(종점) / 위양1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">위양2</span></td><td class="cell">위양2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">조천</span></td><td class="cell">조천 시외버스터미널 → 시외버스터미널(종점) / 조천 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">청운</span></td><td class="cell">청운 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">초동1</span></td><td class="cell">초동1 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">초동2</span></td><td class="cell">초동2 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">칠성</span></td><td class="cell">칠성 밀양역 → 밀양역</td></tr>
+<tr><td class="cell"><span class="nw">표충사</span></td><td class="cell">표충사 시외버스터미널 → 시외버스터미널(종점) / 표충사 시외버스터미널 → 시외버스터미널(종점) / 표충사 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">한성1</span></td><td class="cell">한성1 밀양관아 → 밀양관아</td></tr>
+<tr><td class="cell"><span class="nw">한성2</span></td><td class="cell">한성2 밀양관아 → 밀양관아</td></tr>
+<tr><td class="cell"><span class="nw">화봉</span></td><td class="cell">화봉 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+<tr><td class="cell"><span class="nw">활성</span></td><td class="cell">활성 시외버스터미널 → 시외버스터미널(종점)</td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 77개와 정류장 4,442곳입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 밀양시(38080) 경유정류소 · 카카오맵 버스노선.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">21</td><td class="cell">일반버스</td><td class="cell">e편한밀양강</td><td class="cell">밀양역</td><td class="cell">35</td></tr>
+<tr><td class="cell">22(직행)</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">표충사종점</td><td class="cell">20</td></tr>
+<tr><td class="cell">22.(직행)</td><td class="cell">일반버스</td><td class="cell">표충사종점</td><td class="cell">밀양역</td><td class="cell">21</td></tr>
+<tr><td class="cell">23</td><td class="cell">일반버스</td><td class="cell">대동아파트</td><td class="cell">밀양역</td><td class="cell">33</td></tr>
+<tr><td class="cell">24</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">43</td></tr>
+<tr><td class="cell">25(호출형)</td><td class="cell">일반버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진읍행정복지센터</td><td class="cell">2</td></tr>
+<tr><td class="cell">25-1</td><td class="cell">일반버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">30</td></tr>
+<tr><td class="cell">25-2</td><td class="cell">일반버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">35</td></tr>
+<tr><td class="cell">26</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">32</td></tr>
+<tr><td class="cell">27-1</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">34</td></tr>
+<tr><td class="cell">27-2</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">가곡주공아파트</td><td class="cell">47</td></tr>
+<tr><td class="cell">100</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">50</td></tr>
+<tr><td class="cell">200</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">48</td></tr>
+<tr><td class="cell">300</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">48</td></tr>
+<tr><td class="cell">300부북</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">51</td></tr>
+<tr><td class="cell">300상동</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">69</td></tr>
+<tr><td class="cell">300청운</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">48</td></tr>
+<tr><td class="cell">400</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">48</td></tr>
+<tr><td class="cell">400금곡</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">75</td></tr>
+<tr><td class="cell">500</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">43</td></tr>
+<tr><td class="cell">600</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">43</td></tr>
+<tr><td class="cell">600금동</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">가곡주공아파트</td><td class="cell">43</td></tr>
+<tr><td class="cell">감물리1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">132</td></tr>
+<tr><td class="cell">감물리2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">133</td></tr>
+<tr><td class="cell">고례</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">200</td></tr>
+<tr><td class="cell">구기</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">38</td></tr>
+<tr><td class="cell">국전</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">194</td></tr>
+<tr><td class="cell">금동</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">밀양역</td><td class="cell">66</td></tr>
+<tr><td class="cell">남산</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">104</td></tr>
+<tr><td class="cell">대촌</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">93</td></tr>
+<tr><td class="cell">대항</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">28</td></tr>
+<tr><td class="cell">대흥동1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">26</td></tr>
+<tr><td class="cell">대흥동2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">25</td></tr>
+<tr><td class="cell">도곡</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">158</td></tr>
+<tr><td class="cell">두곡</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">77</td></tr>
+<tr><td class="cell">멍에실</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">4</td></tr>
+<tr><td class="cell">발례</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">221</td></tr>
+<tr><td class="cell">부산대1</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">11</td></tr>
+<tr><td class="cell">부산대2</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">11</td></tr>
+<tr><td class="cell">부산대3</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">38</td></tr>
+<tr><td class="cell">삼남1</td><td class="cell">농어촌(일반)버스</td><td class="cell">행복마을아파트</td><td class="cell">행복한마을아파트</td><td class="cell">10</td></tr>
+<tr><td class="cell">삼남2</td><td class="cell">농어촌(일반)버스</td><td class="cell">수산터미널</td><td class="cell">수산터미널</td><td class="cell">21</td></tr>
+<tr><td class="cell">삼남3</td><td class="cell">농어촌(일반)버스</td><td class="cell">행복마을아파트</td><td class="cell">행복한마을아파트</td><td class="cell">13</td></tr>
+<tr><td class="cell">삼남4</td><td class="cell">농어촌(일반)버스</td><td class="cell">수산터미널</td><td class="cell">수산터미널</td><td class="cell">16</td></tr>
+<tr><td class="cell">삼랑</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">33</td></tr>
+<tr><td class="cell">삼랑진</td><td class="cell">일반버스</td><td class="cell">밀양역(종점)</td><td class="cell">밀양역</td><td class="cell">49</td></tr>
+<tr><td class="cell">삼랑진1-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">12</td></tr>
+<tr><td class="cell">삼랑진1-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">21</td></tr>
+<tr><td class="cell">삼랑진1-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">23</td></tr>
+<tr><td class="cell">삼랑진1-4</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">11</td></tr>
+<tr><td class="cell">삼랑진1-5</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">12</td></tr>
+<tr><td class="cell">삼랑진2-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">9</td></tr>
+<tr><td class="cell">삼랑진2-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">17</td></tr>
+<tr><td class="cell">삼랑진2-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">삼랑진역</td><td class="cell">삼랑진역</td><td class="cell">17</td></tr>
+<tr><td class="cell">상동</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">35</td></tr>
+<tr><td class="cell">서가정1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">57</td></tr>
+<tr><td class="cell">서가정2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">111</td></tr>
+<tr><td class="cell">소태</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">71</td></tr>
+<tr><td class="cell">수산</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">82</td></tr>
+<tr><td class="cell">신곡</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">170</td></tr>
+<tr><td class="cell">얼음골</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">245</td></tr>
+<tr><td class="cell">엄광1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">72</td></tr>
+<tr><td class="cell">엄광2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">73</td></tr>
+<tr><td class="cell">영남</td><td class="cell">농어촌(일반)버스</td><td class="cell">밀양관아</td><td class="cell">밀양관아</td><td class="cell">31</td></tr>
+<tr><td class="cell">용활</td><td class="cell">농어촌(일반)버스</td><td class="cell">밀양관아</td><td class="cell">밀양관아</td><td class="cell">15</td></tr>
+<tr><td class="cell">위양1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">72</td></tr>
+<tr><td class="cell">위양2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">30</td></tr>
+<tr><td class="cell">조천</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">129</td></tr>
+<tr><td class="cell">청운</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">22</td></tr>
+<tr><td class="cell">초동1</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">73</td></tr>
+<tr><td class="cell">초동2</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">71</td></tr>
+<tr><td class="cell">칠성</td><td class="cell">일반버스</td><td class="cell">밀양역</td><td class="cell">밀양역</td><td class="cell">20</td></tr>
+<tr><td class="cell">표충사</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">194</td></tr>
+<tr><td class="cell">한성1</td><td class="cell">농어촌(일반)버스</td><td class="cell">밀양관아</td><td class="cell">밀양관아</td><td class="cell">28</td></tr>
+<tr><td class="cell">한성2</td><td class="cell">농어촌(일반)버스</td><td class="cell">밀양관아</td><td class="cell">밀양관아</td><td class="cell">30</td></tr>
+<tr><td class="cell">화봉</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">53</td></tr>
+<tr><td class="cell">활성</td><td class="cell">일반버스</td><td class="cell">시외버스터미널</td><td class="cell">시외버스터미널(종점)</td><td class="cell">37</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">21번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>e편한밀양강 → 밀양역</b> (35개 정류장) — e편한밀양강 · e편한밀양강정문 · 롯데아파트정문 · 밀양고등학교 · 삼우아파트 · 내이동우체국 · 영남루 · 전통시장 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 밀성제일고등학교 · 밀양시청 · 배드민턴경기장 · 현대아파트 · 내이LH아파트 · 쌍용예가 · 서원유통 · 밀양시청 · 밀성제일고등학교 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 대승빌라 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=21%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">22(직행)번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 표충사종점</b> (20개 정류장) — 밀양역 · 가곡동행정복지센터 · 청구아파트 · 청소년문화의집 · 아리랑아트센터 · 교동행정복지센터 · 범북 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 선샤인테마파크 · 단장숲 · 태룡 · 사연 · 석전 · 아불 · 표충사상가 · 표충사종점</p>
+<p class="links"><a href="https://map.kakao.com/?q=22%28%EC%A7%81%ED%96%89%29%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">22.(직행)번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>표충사종점 → 밀양역</b> (21개 정류장) — 표충사종점 · 표충사상가 · 아불 · 석전 · 사연 · 태룡 · 단장숲 · 선샤인테마파크 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 전통시장 · 영남루 · 세무서 · 밀주초등학교 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=22.%28%EC%A7%81%ED%96%89%29%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">23번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>대동아파트 → 밀양역</b> (33개 정류장) — 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 마암터널 · e편한세상삼문아파트 · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · e편한밀양강정문 · 롯데아파트정문 · 식량과학원사거리 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 대승빌라 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=23%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">24번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (43개 정류장) — 밀양역 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 밀양시보건소 · 제일훼미리아파트(다산한의원) · 미리벌초등학교 · 푸르지오입구 · 롯데아파트정문 · 식량과학원사거리 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 아리랑아트센터 · 대경파미르 · 문화탕 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=24%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">25(호출형)번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진읍행정복지센터</b> (2개 정류장) — 삼랑진역 · 삼랑진읍행정복지센터</p>
+<p class="links"><a href="https://map.kakao.com/?q=25%28%ED%98%B8%EC%B6%9C%ED%98%95%29%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">25-1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (30개 정류장) — 삼랑진역 · 작원교앞 · 벚꽃카페앞 · 서남 · 벚꽃오거리앞 · 구남(안촌) · 안촌마을회관입구 · 안촌 · 숭촌 · 안촌 · 안촌마을회관입구 · 구남(안촌) · 구남(남촌) · 농부카페 · 남촌 · 농부카페 · 구남(남촌) · 구남(안촌) · 벚꽃오거리앞 · 동촌마을 · 서남 · 벚꽃카페앞 · 작원교앞 · 작은검세 · 검세마을회관 · 금강암입구 · 큰검세 · 삼랑진역 · 삼랑진읍행정복지센터 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=25-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">25-2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (35개 정류장) — 삼랑진역 · 큰검세 · 금강암입구 · 검세마을회관 · 작은검세 · 작원교앞 · 벚꽃카페앞 · 서남 · 동촌마을 · 벚꽃오거리앞 · 구남(안촌) · 구남(남촌) · 농부카페 · 남촌 · 농부카페 · 구남(남촌) · 구남(안촌) · 안촌마을회관입구 · 안촌 · 숭촌 · 안촌 · 안촌마을회관입구 · 구남(안촌) · 벚꽃오거리앞 · 동촌마을 · 서남 · 벚꽃카페앞 · 작원교앞 · 작은검세 · 검세마을회관 · 금강암입구 · 큰검세 · 삼랑진역 · 삼랑진읍행정복지센터 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=25-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">26번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (32개 정류장) — 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 나노융합센터 · 한골 · 제대사거리 · 신흥 · 롯데아파트정문맞은편 · e편한밀양강정문 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · e편한세상삼문아파트 · 유한강변 · 강변뚝길(밀양여중) · 용두교 · 세종고교(뚝길) · 밀양축산농협 가곡지점 · 밀양우체국 · 대승빌라 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=26%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">27-1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (34개 정류장) — 밀양역 · 세종고교(뚝길) · 강변뚝길(밀양여중) · 유한강변 · e편한세상삼문아파트 · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · e편한밀양강정문 · 롯데아파트정문 · 식량과학원사거리 · 시외버스터미널 · 하이마트 · 북성로(신선탕) · 대경파미르 · 아리랑아트센터 · 밀양향교 · 밀성초등학교 · 밀성고등학교 · 북성로(신선탕) · 하이마트 · 시외버스터미널 · 식량과학원사거리 · 롯데아파트정문맞은편 · e편한밀양강정문 · 밀양병원 · 시립도서관 · 세무서 · 밀양여자중학교 · 용두교 · 세종고교(뚝길) · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=27-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">27-2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 가곡주공아파트</b> (47개 정류장) — 밀양역 · 세종고교(뚝길) · 밀양여자중학교 · 청구아파트 · 여성회관 · 세광아파트 · e편한밀양강정문 · 롯데아파트정문 · 식량과학원사거리 · 시외버스터미널 · 하이마트 · 북성로(신선탕) · 대경파미르 · 아리랑아트센터 · 밀양향교 · 밀성초등학교 · 밀성고등학교 · 북성로(신선탕) · 하이마트 · 시외버스터미널 · 식량과학원사거리 · 롯데아파트정문맞은편 · e편한밀양강정문 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · e편한세상삼문아파트 · 유한강변 · 강변뚝길(밀양여중) · 용두교 · 세종고교(뚝길) · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양축산농협 가곡지점 · 밀양우체국 · 대승빌라 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=27-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">100번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (50개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 밀양아리랑시장 남문 · 시민약국맞은편 · 축협 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 교동사거리 · 한울아파트 · 우신아파트 · 목화아파트 · 춘복타워 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 해천상상루 · 의열체험관 · 내이동우체국 · 삼우아파트 · 밀양고등학교 · 밀양문화원 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · 구삼문동행정복지센터 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양축산농협 가곡지점 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=100%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">200번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (48개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 제일훼미리아파트(다산한의원) · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · 맥도날드 · 밀양고등학교 · 삼우아파트 · 내이동우체국 · 축협 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 춘복타워 · 목화아파트 · 우신아파트 · 한울아파트 · 교동사거리 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 해천상상루 · 의열체험관 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=200%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (48개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 영남루 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 서원유통 · 내이LH아파트 · 내이LH아파트 · 현대아파트 · 배드민턴경기장 · 밀양시청 · 밀성제일고등학교 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 해천상상루 · 의열체험관 · 내이동우체국 · 삼우아파트 · 밀양고등학교 · 롯데아파트정문맞은편 · e편한밀양강정문 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · 구삼문동행정복지센터 · 밀양시보건소 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=300%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300부북번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (51개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 영남루 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 서원유통 · 내이LH아파트 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 내이LH아파트 · 현대아파트 · 배드민턴경기장 · 밀양시청 · 밀성제일고등학교 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 해천상상루 · 의열체험관 · 내이동우체국 · 삼우아파트 · 밀양고등학교 · 밀양문화원 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · 구삼문동행정복지센터 · 밀양시보건소 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=300%EB%B6%80%EB%B6%81%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300상동번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (69개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 영남루 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 해천상상루 · 의열체험관 · 내이동우체국 · 삼우아파트 · 밀양고등학교 · 밀양문화원 · 밀양병원 · 새미리벌로 · 세경아파트앞 · 푸르지오입구 · 미리벌초등학교 · 구삼문동행정복지센터 · 밀양시보건소 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=300%EC%83%81%EB%8F%99%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300청운번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (48개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 영남루 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대리 · 용재 · 오례 · 덕곡 · 덕곡회관 · 덕곡 · 적항 · 청운 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양축산농협 가곡지점 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=300%EC%B2%AD%EC%9A%B4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">400번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (48개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 밀양시보건소 · 제일훼미리아파트(다산한의원) · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · e편한밀양강정문 · 롯데아파트정문 · 밀양고등학교 · 삼우아파트 · 내이동우체국 · 축협 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 밀성제일고등학교 · 밀양시청 · 배드민턴경기장 · 현대아파트 · 내이LH아파트 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=400%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">400금곡번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (75개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 밀양시보건소 · 제일훼미리아파트(다산한의원) · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · 맥도날드 · 밀양고등학교 · 삼우아파트 · 내이동우체국 · 축협 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=400%EA%B8%88%EA%B3%A1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">500번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (43개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 영남루 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 춘복타워 · 목화아파트 · 우신아파트 · 한울아파트 · 교동사거리 · 밀성초등학교 · 밀성고등학교 · 문화탕 · 해천상상루 · 의열체험관 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=500%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">600번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (43개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 밀양아리랑시장 남문 · 시민약국맞은편 · 축협 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 교동사거리 · 한울아파트 · 우신아파트 · 목화아파트 · 춘복타워 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=600%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">600금동번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 가곡주공아파트</b> (43개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 세종고등학교 · 가곡동행정복지센터 · 용두교 · 밀양여자중학교 · 청구아파트 · 여성회관 · 밀양초등학교 · 밀양아리랑시장 남문 · 시민약국맞은편 · 축협 · 문화탕 · 밀성고등학교 · 밀성초등학교 · 교동사거리 · 한울아파트 · 우신아파트 · 목화아파트 · 춘복타워 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역 · 가곡주공아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=600%EA%B8%88%EB%8F%99%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">감물리1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (65개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 감물리입구 · 선샤인테마파크입구 · 사촌 · 안포동 · 안법 · 법흥 · 사지 · 상봉 · 중리 · 용소 · 당고개 · 용소 · 중리 · 상봉 · 사지 · 법흥 · 안법 · 안포동 · 사촌 · 구미 · 사촌 · 선샤인테마파크입구 · 감물리입구 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (67개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 감물리입구 · 선샤인테마파크입구 · 사촌 · 안포동 · 안법 · 법흥 · 사지 · 상봉 · 중리 · 용소 · 당고개 · 용소 · 중리 · 상봉 · 사지 · 법흥 · 안법 · 안포동 · 사촌 · 구미 · 사촌 · 선샤인테마파크입구 · 감물리입구 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B0%90%EB%AC%BC%EB%A6%AC1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">감물리2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (65개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 감물리입구 · 선샤인테마파크입구 · 사촌 · 구미 · 사촌 · 안포동 · 안법 · 법흥 · 사지 · 상봉 · 중리 · 용소 · 당고개 · 용소 · 중리 · 상봉 · 사지 · 법흥 · 안법 · 안포동 · 사촌 · 선샤인테마파크입구 · 감물리입구 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (68개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 감물리입구 · 선샤인테마파크입구 · 사촌 · 구미 · 사촌 · 안포동 · 안법 · 법흥 · 사지 · 상봉 · 중리 · 용소 · 당고개 · 용소 · 중리 · 상봉 · 사지 · 법흥 · 안법 · 안포동 · 사촌 · 선샤인테마파크입구 · 감물리입구 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B0%90%EB%AC%BC%EB%A6%AC2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">고례번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (65개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 범도 · 평리 · 모래밭들교 · 고례초등학교 · 고례종점 · 고례초등학교 · 모래밭들교 · 평리 · 범도 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (68개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 범도 · 평리 · 모래밭들교 · 고례초등학교 · 고례종점 · 고례초등학교 · 모래밭들교 · 평리 · 범도 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (67개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 범도 · 평리 · 모래밭들교 · 고례초등학교 · 고례종점 · 고례초등학교 · 모래밭들교 · 평리 · 범도 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B3%A0%EB%A1%80%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">구기번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (38개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 서원유통 · 내이LH아파트 · 부북면행정복지센터 · 신전 · 춘기 · 화산마을입구 · 봉계삼거리 · 청운마을입구 · 가산 · 동산 · 까막수 · 덕법입구 · 평지 · 인산 · 구기 · 당숲 · 구기마을회관 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 동산 · 가산 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 밀양필식자재마트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AC%EA%B8%B0%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">국전번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (63개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 태동 · 용포동 · 무릉 · 지시동 · 진주동 · 양지 · 국서 · 국전저수지 · 국서 · 양지 · 진주동 · 지시동 · 무릉 · 용포동 · 태동 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (66개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 태동 · 용포동 · 무릉 · 지시동 · 진주동 · 양지 · 국서 · 국전저수지 · 국서 · 양지 · 진주동 · 지시동 · 무릉 · 용포동 · 태동 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (65개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 태동 · 용포동 · 무릉 · 지시동 · 진주동 · 양지 · 국서 · 국전저수지 · 국서 · 양지 · 진주동 · 지시동 · 무릉 · 용포동 · 태동 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B5%AD%EC%A0%84%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">금동번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 밀양역</b> (32개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양축산농협 가곡지점 · 밀양우체국 · 밀양역</p>
+<p class="desc"><b>밀양역(종점) → 밀양역</b> (34개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양축산농협 가곡지점 · 밀양우체국 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EA%B8%88%EB%8F%99%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">남산번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (58개 정류장) — 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 평촌 · 사당동 · 조음 · 명성 · 관동 · 평리 · 남산종점 · 평리 · 관동 · 명성 · 조음 · 사당동 · 평촌 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양역 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>밀양역(종점) → 밀양역</b> (46개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 평촌 · 사당동 · 조음 · 명성 · 관동 · 평리 · 남산종점 · 평리 · 관동 · 명성 · 조음 · 사당동 · 평촌 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%82%A8%EC%82%B0%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">대촌번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (93개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 삼태 · 판곡 · 죽월 · 양효 · 효우 · 내진 · 동산 · 까막수 · 덕법입구 · 평지 · 인산 · 소태마을입구 · 두곡마을입구 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 고법입구 · 덕법 · 고법 · 요고리 · 안곡동 · 대촌 · 횟골종점 · 대촌 · 안곡동 · 요고리 · 고법마을회관 · 고법입구 · 까막수 · 덕법입구 · 평지 · 인산 · 소태마을입구 · 두곡마을입구 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 동산 · 내진 · 효우 · 양효 · 죽월 · 판곡 · 삼태 · 신법 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%8C%80%EC%B4%8C%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">대항번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (28개 정류장) — 시외버스터미널 · 서원유통 · 내이LH아파트 · 부북면행정복지센터 · 신전 · 춘기 · 화산마을입구 · 봉계삼거리 · 청운마을입구 · 가산 · 화남 · 하목 · 중항 · 대항종점 · 중항 · 하목 · 화남 · 가산 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%8C%80%ED%95%AD%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">대흥동1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (26개 정류장) — 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 양림간 · 동촌 · 대흥동 · 동촌 · 대성 · 예림오거리 · 밀양경찰서 · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 맥도날드 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%8C%80%ED%9D%A5%EB%8F%991%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">대흥동2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (25개 정류장) — 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양경찰서 · 예림오거리 · 대성 · 동촌 · 대흥동 · 동촌 · 양림간 · 밀양역 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 맥도날드 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%8C%80%ED%9D%A5%EB%8F%992%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">도곡번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (51개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 모정입구 · 모정 · 법성사 · 솔방입구 · 도곡회관 · 도곡종점 · 도곡회관 · 솔방입구 · 고답 · 골안 · 고정 · 옥산 · 감마종점 · 옥산 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (54개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 모정입구 · 모정 · 법성사 · 솔방입구 · 도곡회관 · 도곡종점 · 도곡회관 · 솔방입구 · 고답 · 골안 · 고정 · 옥산 · 감마종점 · 옥산 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (53개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 모정입구 · 모정 · 법성사 · 솔방입구 · 도곡회관 · 도곡종점 · 도곡회관 · 솔방입구 · 고답 · 골안 · 고정 · 옥산 · 감마종점 · 옥산 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%8F%84%EA%B3%A1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">두곡번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (77개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 삼태 · 판곡 · 죽월 · 양효 · 효우 · 내진 · 동산 · 까막수 · 덕법입구 · 평지 · 인산 · 구기 · 당숲 · 두곡마을입구 · 두곡다리 · 두곡 · 가곡종점 · 두곡 · 두곡다리 · 두곡마을입구 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 동산 · 내진 · 효우 · 양효 · 죽월 · 판곡 · 삼태 · 신법 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%91%90%EA%B3%A1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">멍에실번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (4개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실종점 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%A9%8D%EC%97%90%EC%8B%A4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">발례번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (72개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 임고정 · 발음 · 발례종점 · 발음 · 임고정 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (75개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 임고정 · 발음 · 발례종점 · 발음 · 임고정 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (74개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 임고정 · 발음 · 발례종점 · 발음 · 임고정 · 소고 · 임고정 · 백평 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B0%9C%EB%A1%80%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">부산대1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (11개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실입구 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 금곡 · 남포리 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%EB%8C%801%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">부산대2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (11개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실입구 · 남포리 · 금곡 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%EB%8C%802%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">부산대3번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (38개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실입구 · 남포리 · 금곡 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 제일훼미리아파트(다산한의원) · 미리벌초등학교 · 푸르지오입구 · 세경아파트앞 · 새미리벌로 · 세광아파트 · 맥도날드 · 식량과학원사거리 · 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 전통시장 · 영남루 · 밀양초등학교 · 시립도서관 · 세무서 · 밀양여자중학교 · 부전아파트 · 밀주초등학교 · 구 가곡시장 · 밀양우체국 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%EB%8C%803%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼남1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>행복마을아파트 → 행복한마을아파트</b> (10개 정류장) — 행복마을아파트 · 수산터미널 · 하남스포츠센터 · 창동 · 대사동 · 덕동 · 대사동 · 창동 · 수산터미널 · 행복한마을아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%82%A81%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼남2번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>수산터미널 → 수산터미널</b> (21개 정류장) — 수산터미널 · 행복한마을아파트 · 서편 · 곡강 · 성북 · 초동연가길 · 반월 · 초동연가길 · 차월 · 예촌마을 · 대곡 · 둔두골 · 성암 · 명포 · 신포 · 검산 · 성북 · 곡강 · 서편 · 행복마을아파트 · 수산터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%82%A82%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼남3번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>행복마을아파트 → 행복한마을아파트</b> (13개 정류장) — 행복마을아파트 · 수산터미널 · 대평 · 야촌 · 신촌 · 대성동 · 어은 · 대성동 · 신촌 · 야촌 · 대평 · 수산터미널 · 행복한마을아파트</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%82%A83%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼남4번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>수산터미널 → 수산터미널</b> (16개 정류장) — 수산터미널 · 행복한마을아파트 · 서편 · 곡강 · 성북 · 차월 · 예촌마을 · 대곡 · 둔두골 · 명포 · 검산 · 성북 · 곡강 · 서편 · 행복마을아파트 · 수산터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%82%A84%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (33개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실입구 · 남포리 · 금곡 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 용성 · 청용입구 · 칠성 · 효심추모공원 · 대신경로당 · 대신 · 송지사거리 · 삼랑진역 · 삼랑진종점 · 삼랑진역 · 송지사거리 · 신천 · 대신 · 대신경로당 · 미전농공단지 · 칠성 · 청용입구 · 용성 · 청학 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 금곡 · 남포리 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역(종점) → 밀양역</b> (49개 정류장) — 밀양역(종점) · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 평촌 · 화성 · 거족 · 대신 · 송지사거리 · 삼랑진역 · 삼랑진종점 · 삼랑진역 · 송지사거리 · 신천 · 대신 · 거족 · 화성 · 평촌 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양축산농협 가곡지점 · 밀양우체국 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%84%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진1-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (12개 정류장) — 삼랑진역 · 송지사거리 · 대신 · 거족 · 뒷기미 · 낙동상부 · 낙동내부 · 낙동하부 · 낙동하양 · 동보아파트 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%841-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진1-2번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (21개 정류장) — 삼랑진역 · 송지사거리 · 대신 · 대천 · 미전 · 미촌 · 용전 · 용전2 · 용전3 · 용전4 · 용전5 · 용전4 · 용전3 · 용전2 · 용전 · 미촌 · 미전 · 대천 · 대신 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%841-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진1-3번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (23개 정류장) — 삼랑진역 · 송지사거리 · 대신 · 거족 · 대신 · 대천 · 미전 · 미촌 · 용전 · 용전2 · 용전3 · 용전4 · 용전5 · 용전4 · 용전3 · 용전2 · 용전 · 미촌 · 미전 · 대천 · 대신 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%841-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진1-4번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (11개 정류장) — 삼랑진역 · 송지사거리 · 동보아파트 · 낙동하양 · 낙동하부 · 낙동내부 · 낙동하부 · 낙동하양 · 동보아파트 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%841-4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진1-5번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (12개 정류장) — 삼랑진역 · 송지사거리 · 동보아파트 · 낙동하양 · 낙동하부 · 낙동내부 · 낙동상부 · 뒷기미 · 거족 · 대신 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%841-5%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진2-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (9개 정류장) — 삼랑진역 · 칠기점 · 무곡 · 밤골 · 무곡 · 칠기점 · 삼랑진역 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%842-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진2-2번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (17개 정류장) — 삼랑진역 · 칠기점 · 무곡 · 광천(율곡) · 덕촌 · 우곡 · 염동회관 · 구천산가든 · 한국그리드 · 덕촌 · 광천(율곡) · 무곡 · 밤골 · 칠기점 · 삼랑진역 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%842-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">삼랑진2-3번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>삼랑진역 → 삼랑진역</b> (17개 정류장) — 삼랑진역 · 칠기점 · 무곡 · 밤골 · 광천(율곡) · 덕촌 · 우곡 · 염동회관 · 구천산가든 · 한국그리드 · 덕촌 · 광천(율곡) · 무곡 · 칠기점 · 삼랑진역 · 송지사거리 · 삼랑진역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%82%BC%EB%9E%91%EC%A7%842-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">상동번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (35개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%83%81%EB%8F%99%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">서가정1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (57개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 신숲동 · 신촌 · 중산 · 장재기 · 고라 · 마곡 · 고라 · 가례 · 다례 · 서가정종점 · 가례 · 새터 · 아치실 · 곰골 · 웅동 · 관동 · 중산 · 신촌 · 신숲동 · 덕암 · 상촌 · 덕암 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%84%9C%EA%B0%80%EC%A0%951%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">서가정2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (57개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 덕암 · 상촌 · 덕암 · 신숲동 · 신촌 · 중산 · 관동 · 웅동 · 곰골 · 아치실 · 새터 · 가례 · 다례 · 서가정종점 · 가례 · 고라 · 마곡 · 고라 · 장재기 · 중산 · 신촌 · 신숲동 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (54개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 신숲동 · 신촌 · 중산 · 관동 · 웅동 · 곰골 · 아치실 · 새터 · 가례 · 다례 · 서가정종점 · 가례 · 고라 · 마곡 · 고라 · 장재기 · 중산 · 신촌 · 신숲동 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%84%9C%EA%B0%80%EC%A0%952%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">소태번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (71개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 삼태 · 판곡 · 죽월 · 양효 · 효우 · 내진 · 동산 · 까막수 · 평지 · 인산 · 구기 · 당숲 · 두곡마을입구 · 소태종점 · 두곡마을입구 · 당숲 · 구기 · 인산 · 평지 · 까막수 · 동산 · 내진 · 효우 · 양효 · 죽월 · 판곡 · 삼태 · 신법 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%86%8C%ED%83%9C%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">수산번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (82개 정류장) — 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 평촌 · 마산 · 인산 · 당곡 · 동산 · 외산 · 오산 · 해동 · 예동 · 명례 · 도암 · 신촌 · 칠정 · 백산 · 시동 · 롯데리아 · 농협 · 수산터미널 · 농협 · 새마을금고 하남지점 · 시동 · 백산 · 칠정 · 신촌 · 도암 · 명례 · 예동 · 해동 · 오산 · 외산 · 동산 · 당곡 · 인산 · 마산 · 평촌 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양역 · 밀양우체국 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 맥도날드 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%88%98%EC%82%B0%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">신곡번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (55개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 골안 · 고답 · 모정 · 모정입구 · 외매화 · 매화 · 오곡리회관 · 신지종점 · 절골 · 양지 · 오곡리회관 · 매화 · 외매화 · 모정입구 · 모정 · 고답 · 골안 · 고정 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (58개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 골안 · 고답 · 모정 · 모정입구 · 외매화 · 매화 · 오곡리회관 · 신지종점 · 절골 · 양지 · 오곡리회관 · 매화 · 외매화 · 모정입구 · 모정 · 고답 · 골안 · 고정 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (57개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 길곡 · 가실 · 새각단 · 평능 · 유산 · 금곡 · 상동농협 · 상동역 · 고정 · 골안 · 고답 · 모정 · 모정입구 · 외매화 · 매화 · 오곡리회관 · 신지종점 · 절골 · 양지 · 오곡리회관 · 매화 · 외매화 · 모정입구 · 모정 · 고답 · 골안 · 고정 · 상동역 · 상동농협 · 금곡 · 유산 · 평능 · 새각단 · 가실 · 길곡 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%8B%A0%EA%B3%A1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">얼음골번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (80개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 대사 · 인곡 · 가인 · 야촌 · 원서 · 백동골 · 남명 · 깻들 · 신명 · 얼음골종점 · 신명 · 깻들 · 남명 · 백동골 · 원서 · 야촌 · 가인 · 인곡 · 대사 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (83개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 대사 · 인곡 · 가인 · 야촌 · 원서 · 백동골 · 남명 · 깻들 · 신명 · 얼음골종점 · 신명 · 깻들 · 남명 · 백동골 · 원서 · 야촌 · 가인 · 인곡 · 대사 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (82개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 박산 · 괴곡 · 용암 · 저전 · 금암 · 작평 · 소고 · 임고정 · 백평 · 송백 · 대사 · 인곡 · 가인 · 야촌 · 원서 · 백동골 · 남명 · 깻들 · 신명 · 얼음골종점 · 신명 · 깻들 · 남명 · 백동골 · 원서 · 야촌 · 가인 · 인곡 · 대사 · 송백 · 백평 · 임고정 · 소고 · 작평 · 금암 · 저전 · 용암 · 괴곡 · 박산 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%96%BC%EC%9D%8C%EA%B3%A8%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">엄광1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (35개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 남가 · 숲촌 · 중촌 · 엄광종점 · 중촌 · 숲촌 · 남가 · 남계 · 양덕 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (37개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 남가 · 숲촌 · 중촌 · 엄광종점 · 중촌 · 숲촌 · 남가 · 남계 · 양덕 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%97%84%EA%B4%911%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">엄광2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (35개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 양덕 · 남계 · 남가 · 숲촌 · 중촌 · 엄광종점 · 중촌 · 숲촌 · 남가 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (38개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 양덕 · 남계 · 남가 · 숲촌 · 중촌 · 엄광종점 · 중촌 · 숲촌 · 남가 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%97%84%EA%B4%912%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">영남번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>밀양관아 → 밀양관아</b> (31개 정류장) — 밀양관아 · 제일병원 · 하이마트 · 북성로(신선탕) · 밀성고등학교 · 밀성초등학교 · 교동행정복지센터 · 매일 · 신안 · 구곡 · 포평 · 금곡 · 상동역 · 옥산 · 바깥여수 · 안여수 · 바깥여수 · 옥산 · 상동역 · 금곡 · 포평 · 구곡 · 신안 · 매일 · 교동행정복지센터 · 밀성제일고등학교 · 가야동물병원 · 하이마트 · 제일병원 · 북성로타리 · 밀양관아</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%98%81%EB%82%A8%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">용활번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>밀양관아 → 밀양관아</b> (15개 정류장) — 밀양관아 · 동문고개 · 용평1통 · 용평2통 · 장선마을 · 살내마을 · 활성2통회관 · 율전마을회관 · 살내마을 · 모례마을 · 장선마을 · 용평2통 · 용평1통 · 동문고개 · 밀양관아</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%9A%A9%ED%99%9C%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">위양1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (31개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 배드민턴경기장 · 지동마을 · 한국화이바뒤 · 밀양구치소 · 용포마을 · 화산마을 · 화산3반 · 무연마을 · 무연 · 연포 · 위양지 · 도방동 · 위양 · 장동 · 새장동 · 퇴로 · 퇴로마을 · 월산 · 월산 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (41개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 배드민턴경기장 · 지동마을 · 한국화이바뒤 · 밀양구치소 · 용포마을 · 화산마을 · 화산3반 · 무연마을 · 무연 · 연포 · 위양지 · 도방동 · 위양 · 장동 · 새장동 · 퇴로마을 · 월산 · 월산 · 월산 · 월산 · 퇴로마을 · 퇴로 · 하목 · 중항 · 대항종점 · 중항 · 하목 · 화남 · 가산 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%9C%84%EC%96%911%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">위양2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (30개 정류장) — 시외버스터미널 · 서원유통 · 내이LH아파트 · 부북면행정복지센터 · 신전 · 춘기 · 화산마을입구 · 봉계삼거리 · 청운마을입구 · 월산 · 월산 · 퇴로마을 · 퇴로 · 새장동 · 장동 · 위양 · 도방동 · 위양지 · 연포 · 무연 · 무연마을 · 화산3반 · 화산마을 · 용포마을 · 밀양구치소 · 한국화이바뒤 · 지동마을 · 배드민턴경기장 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%9C%84%EC%96%912%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">조천번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (75개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 삼태 · 판곡 · 죽월 · 양효 · 효우 · 내진 · 동산 · 까막수 · 덕법입구 · 평지 · 인산 · 구기 · 당숲 · 근기 · 호음동 · 조천종점 · 호음동 · 근기 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 동산 · 내진 · 효우 · 양효 · 죽월 · 판곡 · 삼태 · 신법 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (54개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 삼태 · 판곡 · 죽월 · 양효 · 효우 · 내진 · 동산 · 까막수 · 덕법입구 · 평지 · 인산 · 구기 · 당숲 · 근기 · 호음동 · 조천종점 · 호음동 · 근기 · 당숲 · 구기 · 인산 · 평지 · 덕법입구 · 까막수 · 동산 · 가산 · 청운마을입구 · 봉계삼거리 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A1%B0%EC%B2%9C%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">청운번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (22개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대리 · 용재 · 오례 · 덕곡 · 덕곡회관 · 덕곡 · 적항 · 청운 · 청운마을입구 · 봉계삼거리 · 화산마을입구 · 춘기 · 신전 · 부북농협 · 쌍용예가 · 서원유통 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%B2%AD%EC%9A%B4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">초동1번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (73개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 연상 · 상당동 · 조곡 · 봉황 · 장송 · 새마을 · 삼손 · 삼박골 · 신월 · 신월삼거리 · 초동행정복지센터 · 오방동 · 초동농공공단 · 오방동 · 초동행정복지센터 · 신월삼거리 · 신호 · 성만상회 · 소구령 · 보담 · 보담 · 송마 · 남전 · 아래음달 · 효자문 · 은산 · 은산 · 세천입구 · 세천마을회관 · 세천입구 · 무량원 · 평촌 · 한국카본 · 금동 · 내금 · 이연 · 농업기술센터 · 상남면사무소 · 국립종자원 · 기산 · 고노실 · 대동아파트 · 당촌 · 운내 · 예림오거리 · 밀양경찰서 · 밀양역 · 밀양축산농협 가곡지점 · 마암터널 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 세광아파트 · 맥도날드 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%B4%88%EB%8F%991%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">초동2번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (71개 정류장) — 시외버스터미널 · 식량과학원사거리 · 밀양문화원 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암터널 · 밀양경찰서 · 예림오거리 · 운내 · 당촌 · 대동아파트 · 고노실 · 기산 · 국립종자원 · 상남면사무소 · 농업기술센터 · 이연 · 내금 · 금동 · 한국카본 · 평촌 · 무량원 · 세천입구 · 세천마을회관 · 세천입구 · 은산 · 은산 · 효자문 · 아래음달 · 남전 · 송마 · 보담 · 보담 · 소구령 · 성만상회 · 신호 · 신월삼거리 · 초동행정복지센터 · 오방동 · 초동농공공단 · 오방동 · 초동행정복지센터 · 신월삼거리 · 신월 · 삼박골 · 삼손 · 새마을 · 장송 · 봉황 · 조곡 · 상당동 · 연상 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%B4%88%EB%8F%992%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">칠성번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>밀양역 → 밀양역</b> (20개 정류장) — 밀양역 · 가곡주공아파트 · 멍에실입구 · 남포리 · 금곡 · 임천 · 숭진입구 · 부산대학교밀양캠퍼스 · 용성 · 청용입구 · 칠성 · 청용입구 · 용성 · 청학 · 부산대학교밀양캠퍼스 · 숭진입구 · 임천 · 금곡 · 남포리 · 밀양역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%B9%A0%EC%84%B1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">표충사번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (63개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 삼거 · 시전 · 표충사상가 · 표충사종점 · 표충사상가 · 시전 · 삼거 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (66개 정류장) — 시외버스터미널 · 영남아파트 · 제일병원 · 북성로타리 · 청소년문화의집 · 동문고개 · 밀양소방서 · 아리랑아트센터 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 삼거 · 시전 · 표충사상가 · 표충사종점 · 표충사상가 · 시전 · 삼거 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (65개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 다원 · 죽남 · 본촌 · 금곡 · 금곡교 · 홍제중학교 · 단장숲 · 태룡 · 사연 · 동화 · 석전 · 아불 · 삼거 · 시전 · 표충사상가 · 표충사종점 · 표충사상가 · 시전 · 삼거 · 아불 · 석전 · 동화 · 사연 · 태룡 · 단장숲 · 홍제중학교 · 금곡 · 본촌 · 죽남 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 아리랑아트센터 · 밀양소방서 · 동문고개 · 전통시장 · 대웅동물병원 · 제일병원 · 영남아파트 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%91%9C%EC%B6%A9%EC%82%AC%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">한성1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>밀양관아 → 밀양관아</b> (28개 정류장) — 밀양관아 · 대웅동물병원 · 제일병원 · 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대리 · 부북LH · 송악마을 · 내곡 · 후포 · 후포2 · 명사십리 · 벤텍 · 전사포 · 사포초등학교 · 전사포(부북농협) · 동암(현대그린푸드) · 동암(한일정비) · 마암교차로 · 유한강변아파트 · 구삼문동행정복지센터 · 삼문주공아파트 · 밀양병원 · 오리배선착장 · 영남루 · 밀양관아</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%95%9C%EC%84%B11%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">한성2번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>밀양관아 → 밀양관아</b> (30개 정류장) — 밀양관아 · 대웅동물병원 · 제일병원 · 시외버스터미널 · 식량과학원사거리 · 밀양병원 · 삼문주공아파트 · 제일훼미리 · 유한강변아파트 · 마암교차로 · 동암(한일정비) · 동암(현대그린푸드) · 전사포(부북농협) · 사포초등학교 · 전사포 · 벤텍 · 명사십리 · 후포2 · 후포 · 내곡 · 송악마을 · 부북LH · 제대리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널 · 제일병원 · 북성로타리 · 밀양관아</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%95%9C%EC%84%B12%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">화봉번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (53개 정류장) — 시외버스터미널 · 식량과학원사거리 · 롯데아파트 · 신흥 · 제대사거리 · 한골 · 마흘 · 백안 · 가복 · 신생 · 운정 · 솟질 · 정곡 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 신법 · 태봉사 · 화봉 · 모곡 · 영신 · 영안종점 · 영신 · 모곡 · 화봉 · 태봉사 · 신법 · 신법삼거리 · 무안파출소앞 · 무안정류소 · 농협하나로마트 · 정웅기병원 · 무안농협 · 무안정류소 · 신법삼거리 · 정곡 · 솟질 · 운정 · 신생 · 가복 · 백안 · 마흘 · 한골 · 제대사거리 · 신흥 · 롯데아파트 · 식량과학원사거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%94%EB%B4%89%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">활성번 <span class="meta">일반버스</span></p>
+<p class="desc"><b>시외버스터미널 → 시외버스터미널(종점)</b> (37개 정류장) — 시외버스터미널 · 신촌오거리(밀양시산림조합) · 밀양시청 · 밀성제일고등학교 · 교동사거리 · 경남진로교육원(아리랑아트센터) · 교동행정복지센터 · 범북 · 범북 · 긴늪 · 동밀양농협 하나로마트 · 정문 · 화동 · 양덕입구 · 대촌 · 신기 · 다원 · 율전마을회관 · 활성종점 · 율전마을회관 · 다원 · 신기 · 대촌 · 양덕입구 · 화동 · 정문 · 동밀양농협 하나로마트 · 긴늪 · 범북 · 범북 · 교동행정복지센터 · 대웅맨션 · 밀양향교 · 밀성제일고등학교 · 밀양시청 · 신촌오거리 · 시외버스터미널(종점)</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%9C%EC%84%B1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B0%80%EC%96%91" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<h2>밀양시외버스터미널 출발 시외·고속버스 9개 노선</h2>
+<p class="note">부산·마산·창녕·김해·울산·경산 방면 시외버스가 이 터미널에서 출발합니다. 표충사·얼음골·석남사 방면은 시외버스와 시내버스가 함께 다닙니다.</p>
+<p class="desc">밀양시외버스터미널 — 밀양시 북성로 7 (내이동 1187-1) · 055-354-6107</p>
+<p class="meta">시외 9</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">부산서부(사상)</span></td><td class="cell">6,000원</td><td class="cell">약 1시간</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:00</span> · <span class="nw">11:00</span> · <span class="nw">13:00</span> · <span class="nw">15:00</span> · <span class="nw">17:10</span> · <span class="nw">19:00</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">밀양터미널 출발 · 하루 7회 · 북구 덕천·구포를 거쳐 부산서부(사상)까지 갑니다. 06:30 수산·동창원IC 경유 부산행(9,500원)이 따로 1회 있습니다.</td></tr>
+<tr><td class="cell"><span class="nw">마산(창원역 경유)</span></td><td class="cell">8,100원</td><td class="cell">약 1시간 30분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">08:00</span> · <span class="nw">09:00</span> · <span class="nw">10:00</span> · <span class="nw">11:20</span> · <span class="nw">12:20</span> · <span class="nw">13:20</span> · <span class="nw">14:00</span> · <span class="nw">15:00</span> · <span class="nw">16:00</span> · <span class="nw">17:00</span> · <span class="nw">18:00</span> · <span class="nw">19:20</span> · <span class="nw">20:20</span></td><td class="cell"><span class="nw">14회</span></td><td class="cell">밀양터미널 출발 · 하루 14회 · 수산·진영신도시·동읍을 거쳐 창원역을 들른 뒤 마산까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">창녕</span></td><td class="cell">6,600원</td><td class="cell">약 50분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">10:00</span> · <span class="nw">13:00</span> · <span class="nw">15:40</span> · <span class="nw">18:00</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">밀양터미널 출발 · 하루 5회 · 무안·부곡·영산을 경유합니다.</td></tr>
+<tr><td class="cell"><span class="nw">김해</span></td><td class="cell">6,900~8,000원</td><td class="cell">약 1시간</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">11:00</span> · <span class="nw">13:00</span> · <span class="nw">16:10</span> · <span class="nw">14:40</span> · <span class="nw">09:30</span> · <span class="nw">17:50</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">밀양터미널 출발 · 하루 7회 · 07:00·11:00·13:00·16:10은 평촌·삼랑진 경유, 14:40은 임천·삼랑진 경유, 09:30·17:50은 수산·진영 경유입니다.</td></tr>
+<tr><td class="cell"><span class="nw">울산</span></td><td class="cell">11,800원</td><td class="cell">약 1시간 20분</td><td class="cell"><span class="nw">09:45</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">밀양터미널 출발 · 하루 1회 · 인터시티경산이 운행합니다.</td></tr>
+<tr><td class="cell"><span class="nw">경산·청도</span></td><td class="cell">확인 안내</td><td class="cell">약 1시간 40분</td><td class="cell"><span class="nw">13:50</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">밀양터미널 출발 · 하루 1회 · 청도와 상동역 부근을 경유해 경산까지 갑니다. 운임은 차내에서 확인하세요.</td></tr>
+<tr><td class="cell"><span class="nw">표충사</span></td><td class="cell">4,200원</td><td class="cell">약 40분</td><td class="cell"><span class="nw">08:00</span> · <span class="nw">10:30</span> · <span class="nw">11:40</span> · <span class="nw">12:40</span> · <span class="nw">14:30</span> · <span class="nw">18:20</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">밀양터미널 출발 · 하루 6회 · 금곡을 거쳐 표충사까지 갑니다. 같은 방면 시내버스가 사이사이 운행해 하루 10회 안팎으로 다닐 수 있습니다.</td></tr>
+<tr><td class="cell"><span class="nw">얼음골·석남사</span></td><td class="cell">7,400원</td><td class="cell">약 50분</td><td class="cell"><span class="nw">08:20</span> · <span class="nw">10:40</span> · <span class="nw">13:00</span> · <span class="nw">14:40</span> · <span class="nw">16:40</span> · <span class="nw">18:10</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">밀양터미널 출발 · 하루 6회(얼음골 경유) · 남명을 거쳐 석남사까지 갑니다. 얼음골을 거치지 않고 남명·석남사로 가는 07:05 차도 1회 있습니다.</td></tr>
+<tr><td class="cell"><span class="nw">부곡·영산</span></td><td class="cell">5,000원 안팎</td><td class="cell">약 35분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">10:00</span> · <span class="nw">13:00</span> · <span class="nw">15:40</span> · <span class="nw">18:00</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">창녕행 노선이 무안·부곡·영산을 차례로 지납니다. 부곡온천이나 영산으로 갈 때 이 차를 이용합니다.</td></tr>
+</tbody></table></div>
+<h2>기차역 2곳</h2>
+<p class="note">코레일 시간표 2026-12 기준 · 첫차·막차는 평일 기준</p>
+<ul class="list">
+<li>
+<p class="nm">밀양역</p>
+<p class="meta">경부선 · 경전선 · 밀양시 중앙로 62 (가곡동)</p>
+<p class="desc">KTX·ITX-새마을·ITX-마음·무궁화호가 서는 경부선 주요 역입니다. KTX는 하루 40편 넘게 정차하고 서울까지 최단 2시간 18분, 수서 2시간 22분, 부산은 ITX-새마을로 37분 걸립니다. 첫차는 05:17 KTX 서울행(월)과 05:39 KTX-산천 서울행(매일), 막차는 00:32 KTX-산천 마산행입니다(2026년 11월 코레일 시간표 기준).</p>
+</li>
+<li>
+<p class="nm">상동역</p>
+<p class="meta">경부선 · 밀양시 상동면 금산리</p>
+<p class="desc">경부선 무궁화호가 일부 정차하는 역입니다. 하루 편수가 적어 승차 전에 시간표를 확인하세요.</p>
+</li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/miryang/">🏠 밀양 생활정보</a></li><li><a href="https://seosan-info.github.io/miryang/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/miryang/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/miryang/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/miryang/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/miryang/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/miryang/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/miryang/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/miryang/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/miryang/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/miryang/guide/dong/">🏘️ 동·읍·면별 17곳</a></li>
+</ul>
+<p class="fine">밀양 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
