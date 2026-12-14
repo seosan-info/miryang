@@ -1783,9 +1783,9 @@ const NSTOP = {
   mode: 'idle',                     /* idle | near(내 위치) | stop(고른 정류장) */
   sel: null, denied: false, all: null
 };
-const NS_DEF = { lat: 36.0190, lng: 129.3435 };   /* 밀양 시내 중심(대잠동) — 위치를 못 받을 때 */
+const NS_DEF = { lat: 35.50217, lng: 128.74602 };   /* 밀양시청 일대 — 위치를 못 받을 때 (포항 좌표 오기 수정 2026-12-14) */
 const NS_CITY = '38080';                          /* 밀양시 TAGO cityCode — 도착정보·정류장 호출에 항상 붙인다 */
-const NS_DEF_LABEL = '밀양 시내 중심(대잠동)';
+const NS_DEF_LABEL = '밀양시청 일대';
 /* 주요 거점 칩 — 화면에는 알기 쉬운 이름을, 조회에는 TAGO 정류장 이름을 쓴다 */
 const NS_HUBS = [
   { t:'밀양시외버스터미널', ns:['시외버스터미널','시외버스터미널(종점)'] },
